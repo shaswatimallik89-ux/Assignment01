@@ -57,7 +57,7 @@ nav{
 .hero p{
     font-size:22px;
     text-align:center;
-    font-style:Regular;
+    font-style:inter;
     margin-bottom:100px;
 }
 .container h2{
@@ -107,5 +107,78 @@ nav{
     
 }
 .speakers{
+    padding: 80px 100px;
+}
+.pricing.container {
+    align-items: center;
+}
+.parcing-card h3{
+    font-size: 48px;
+    font-family: inter;
+    margin-bottom: 50px;
+}
+.sub {
+    margin-top:-50px;
+    font-size: 20px;
+    font-style: inter;
+    text-align: center;
+    color: #525763;
+}
+
+.parcing-card{
+    flex:1;
+    border: 1px solid #282828;
+  
+    box-shadow: 50px;
+    padding: 30px;
+    background: #d4c9c9;
+}
+.pricing-card-extra{
+    flex:1;
+   
+   
+    
+    color: #cccccc; 
+    background-color: #000000;
+    align-items: center;
+   
+    
+}
+.btn0{
+    border-radius: 20px;
+   width: 300px;
+   height: 50px;
+   color: #f7f6f6;
+   font-size: 14px;
+   font-weight: 700px;
+   
+   background-color: #1b4cb6;
+}
+.pricing-card,.pricing-card-extra{
+    flex:1;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid rgb(193, 189, 189);
+    
+    width: 300px;
+  
+   
+}
+.btn1{
+     border-radius: 20px;
+   width: 300px;
+   height: 50px;
+   color: #1c1b1b;
+   font-size: 14px;
+   font-weight: 700px; 
+   background-color: #ffffff;
+}
+.pricing-grid{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+    margin-top: auto;
+}
+.pricing{
     padding: 80px 100px;
 }
