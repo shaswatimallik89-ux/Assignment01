@@ -118,7 +118,7 @@ nav{
     margin-bottom: 50px;
 }
 .sub {
-    margin-top:-50px;
+    margin-top:-5px;
     font-size: 20px;
     font-style: inter;
     text-align: center;
@@ -182,3 +182,54 @@ nav{
 .pricing{
     padding: 80px 100px;
 }
+.ai-section{
+    padding: 80px ;
+    background: #b7bfec;
+    text-align: center;
+}
+
+.ai-section h2{
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.ai-section p{
+    color: #555;
+    margin-bottom: 40px;
+    font-size: 30;
+}
+
+.hackathon-info{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.hackathon-info div{
+    background: rgb(226, 219, 219);
+    border-radius: 12px;
+    padding: 25px;
+    border: 1px solid #ddd;
+}
+footer{
+ background-color: #021131;
+color: #686767;
+padding: 40px 80px;
+height: 50px;
+}
+.footer-top,.footer-bottom{
+   
+    display:flex ;
+    justify-content: space-between;
+align-items: center;
+
+}
+ .footer-links{
+    display: flex;
+    gap: 20px;
+ }
+ .footer-links a{
+    color: #686767;
+    text-decoration: none;
+ }
