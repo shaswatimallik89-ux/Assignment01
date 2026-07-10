@@ -40,7 +40,6 @@ nav{
     padding: 20px;
     align-items:center;
     height: 100vh;
-   
     background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(assets/banner.jpg);
     background-size:cover;
     background-position:center;
@@ -61,11 +60,52 @@ nav{
     font-style:Regular;
     margin-bottom:100px;
 }
-.speakers h2{
-    font-size:40px;
+.container h2{
+    font-size: 56px;
+    margin:auto;
+     padding: 50px; 
     text-align:center;
     font-style:inter;
-    margin-bottom:20px;
-  
 
+
+}
+.speaker-card h4{
+    color:#1b4cb6;
+    font-size:18px;
+    font-weight:700;
+    padding:10px 20px;
+}
+.speaker-card h3{
+    font-style:inter;
+    padding:10px 20px;
+    margin: 2px 0 5px 0;
+    font-size:20px;
+    margin-bottom:1px;
+
+}
+.speaker-card p{
+    font-style:inter;
+    font-size:20px;
+    font-weight:400;
+    padding:10px 20px;
+    margin:  0;
+}
+.speaker-card img{
+    size: cover;
+   width:100%;
+}
+.speaker-card{
+   border: 1px solid #ddd;
+   border-radius: 12px;
+   overflow: hidden;
+}
+.speaker-grid{
+    display:grid;
+   grid-template-columns: repeat(2,1fr);
+    gap:50px;
+    margin: 100px 500;
+    
+}
+.speakers{
+    padding: 80px 100px;
 }
